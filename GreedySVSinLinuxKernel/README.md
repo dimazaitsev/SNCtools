@@ -6,6 +6,11 @@
 
 `pvzm.c` - modified PVZ machine from directory bm5000x to work with greedy semaphores
 
+## Tested on:
+
+Raspberry Pi 5 under Linux Ubuntu 24.04.05 LTS, kernel 6.8
+
+
 ## HOWTO 'greedy' kernel:
 
 Just copy sem-greedy-v2.c to sem.c, rebuild, and boot 'greedy' Linux kernel.
