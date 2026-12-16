@@ -4,23 +4,23 @@
 
 `sem-greedy-v2.c` - modified System V Semaphores (SVS) kernel module
 
-`pvzm.c` - modified PVZM from directory bm5000x to work with greedy semaphores
+`pvzm.c` - modified PVZ machine from directory bm5000x to work with greedy semaphores
 
 ## HOWTO 'greedy' kernel:
 
 Just copy sem-greedy-v2.c to sem.c, rebuild, and boot 'greedy' Linux kernel.
 
-## HOWTO test:
+## HOWTO test 'greedy' kernel:
 
-1) Compile 'greedy' PVZM
+1) Compile 'greedy' PVZ machine
 
   gcc -O3 -o pvzm pvzm.c
 
-2) Second parameter equal to 1 switches to greedy mode
+2) Second parameter equal to 1 switches to greedy mode of SVS
 
   ./pvzm 0 1
 
-3) Try on .h files from bm5000x directory, add.h, mul.h, observing the trace
+3) Try on .h files from bm5000x directory, add.h and mul.h, observing the trace
 
   ./pvzm 2 1
 
