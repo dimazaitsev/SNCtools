@@ -8,8 +8,7 @@
 
 ## Tested on:
 
-Raspberry Pi 5 under Linux Ubuntu 24.04.05 LTS, kernel 6.8
-
+Raspberry Pi 5, processor ARM Cortex-A76 × 4, RAM 8Gb, under Linux Ubuntu 24.04.05 LTS, modified kernel 6.8.12-1068-raspi-greedy-v2
 
 ## HOWTO 'greedy' kernel:
 
