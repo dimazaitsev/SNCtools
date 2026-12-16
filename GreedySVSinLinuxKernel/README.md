@@ -11,6 +11,7 @@
 Raspberry Pi 5, processor ARM Cortex-A76 × 4, RAM 8Gb, under Linux Ubuntu 24.04.05 LTS, modified kernel 6.8.12-1068-raspi-greedy-v1
 
 dima@hare:~$ uname -a
+
 Linux hare 6.8.12-1068-raspi-greedy-v1 #1 SMP PREEMPT_DYNAMIC Tue Dec 15 23:08:12 GMT 2026 aarch64 aarch64 aarch64 GNU/Linux
 
 ## HOWTO 'greedy' kernel:
