@@ -27,6 +27,7 @@ Just copy sem-greedy-v2.c to sem.c, rebuild, and boot 'greedy' Linux kernel.
 5) Run benchmarks from bm5000 directory comparing run times for usual and greedy SVS
 
   ./pvzm 0 0
+  
   ./pvzm 0 1
 
 6) Compute and approximate speed-up
