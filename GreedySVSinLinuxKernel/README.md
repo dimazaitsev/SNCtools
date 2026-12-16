@@ -1,16 +1,16 @@
-## Implementation of greedy semaphores with wait-for-all semantics in Linux kernel
+# Implementation of greedy semaphores with wait-for-all semantics in Linux kernel
 
-# Files:
+## Files:
 
 `sem-greedy-v2.c` - modified System V Semaphores (SVS) kernel module
 
 `pvzm.c` - modified PVZM from directory bm5000x to work with greedy semaphores
 
-# HOWTO 'greedy' kernel:
+## HOWTO 'greedy' kernel:
 
 Just copy sem-greedy-v2.c to sem.c, rebuild, and boot 'greedy' Linux kernel.
 
-# HOWTO test:
+## HOWTO test:
 
 1) Compile 'greedy' PVZM
 
@@ -31,7 +31,7 @@ Just copy sem-greedy-v2.c to sem.c, rebuild, and boot 'greedy' Linux kernel.
 
 6) Compute and approximate speed-up
 
-# References
+## References
 
 Zaitsev, D. A. (2026). Computing on semaphores of Dijkstra with place-transition nets. International Journal of Parallel, Emergent and Distributed Systems, 41(3), 291–320. 
 https://doi.org/10.1080/17445760.2026.2615010
